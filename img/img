@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Colégio Paganoto</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header> class= "topo">
+           
+            <div class="logo-area">
+                <img src = "..." alt = "Logo do Colégio">
+                <span>colégio Paganoto</span>
+            </div>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="contato.html">contato</a>
+                <a href="professores.html">professores</a>
+                <a href="calendário.html">calendário</a>
+            </nav>
+        </header>
+        <main class="main">
+            <section class="main-texto">
+                <h1>educação com propósito, acolhimento e futuro</h1>
+                <div class="linha"></div>
+            <p>
+             colégio paganoto foi um colégio muito colégioso
+            </p>
+            <a class="botão" href="contato.html">Entre em contato!</a>
+        </section>
+        <section class="main-imagem">
+            <div class="apresentacao">
+            <img src="..." alt="Imagem do Colégio">
+            <h2>colégio</h2>
+            <p> conhecimento sendo ...</p>
+        </div>
+        </section>
+        <section class="conteudo">
+            <div class = "texto">
+                <h2>sobre o colégio</h2>
+                <p>
+                    o colegio oferece menrenda...
+                </p>
+                <img src="..." alt="o samuel m. sorrindo feliz inda para sala"
+        </div>
+        </section>
+        </main>
+           
+   
+    </body>
+
+</html> 
+
